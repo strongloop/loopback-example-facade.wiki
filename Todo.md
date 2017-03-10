@@ -7,13 +7,17 @@ This talk focuses on building scalable and resilient microservices with LoopBack
   - [x] Update usage in connector README
   - [x] Update loopback-example-kv-connector
   - [ ] Publish v1 connector
+- Acceptance Criteria
+ - [ ] Output example for each endpoint (JSON in console.log)
+ - [ ] Which endpoints to build?
 - Example / Docs / Presentation - @ritch
   - [x] Diagram for app arch
   - [x] Diagram for caching topology
   - [x] Diagram for health checks
-  - [ ] App Arch explained
-  - [ ] Caching explained
-  - [ ] Health checks explained
+  - [ ] Presentation Outline
+  - [ ] App Arch explained and code example
+  - [ ] Caching explained and code example
+  - [ ] Health checks explained and code example
   - [ ] Copy README / diagrams to slides
 - [x] Facade level summary request should work - @deepak
 - Facade level caching @superkhau
