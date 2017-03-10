@@ -10,8 +10,10 @@ This talk focuses on building scalable and resilient microservices with LoopBack
 - Example / Docs / Presentation - @ritch
   - [x] Diagram for app arch
   - [x] Diagram for caching topology
-  - [ ] Diagram for health checks
-  - [ ] 
+  - [x] Diagram for health checks
+  - [ ] App Arch explained
+  - [ ] Caching explained
+  - [ ] Health checks explained
   - [ ] Copy README / diagrams to slides
 - [ ] Facade level summary request should work - @deepak
 - Facade level caching @superkhau
