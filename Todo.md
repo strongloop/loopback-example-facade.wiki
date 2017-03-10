@@ -39,8 +39,14 @@ This talk focuses on building scalable and resilient microservices with LoopBack
 ## Facade Level Caching
 
 ```sh
-making request to the facade api (`GET http://facade/api/accounts/summary?acccountNumber=$n`)
+client => GET http://facade/api/accounts/$accountNumber
 
+facade => GET http://accounts/api/accounts/$accountNumber
+ // res => AccountObject + $customerNumber
+accounts => GET http://customers/api/customers/$customerNumber
+ // res => Customer
+
+client => res Account
 ```
 
 # Maybe
