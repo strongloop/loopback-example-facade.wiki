@@ -34,6 +34,15 @@ This talk focuses on building scalable and resilient microservices with LoopBack
   - [ ] Support for setting a KV data source as the cache
   - [ ] Simplify https://github.com/strongloop/loopback-example-facade/blob/master/services/facade/server/models/account.js#L7 to `Customer.find`
 
+# Acceptance Criteria
+
+## Facade Level Caching
+
+```sh
+making request to the facade api (`GET http://facade/api/accounts/summary?acccountNumber=$n`)
+
+```
+
 # Maybe
 - Failover strategy - @ritch
   - [ ] 1
