@@ -3,7 +3,7 @@
 This talk focuses on building scalable and resilient microservices with LoopBack. We will go beyond best practices and show you real-world examples that demonstrate caching strategies, health checks, failover and other non-functional requirements for enterprise microservices.
 
 # Must do
-- Publishing v1 - @superkhau
+- Publishing v1 kv-extreme-scale - @superkhau
   - [ ] Update usage in connector README
   - [ ] Update loopback-example-kv-connector
   - [ ] Publish v1 connector
