@@ -1,1 +1,39 @@
-- 1
+> Due date: March 16 (done done)
+
+This talk focuses on building scalable and resilient microservices with LoopBack. We will go beyond best practices and show you real-world examples that demonstrate caching strategies, health checks, failover and other non-functional requirements for enterprise microservices.
+
+# Must do
+- Publishing v1 - @superkhau
+  - [ ] Update usage in connector README
+  - [ ] Update loopback-example-kv-connector
+  - [ ] Publish v1 connector
+- Example - @ritch
+  - [ ] Overview on slides
+  - [ ] Copy overview topics to README
+- Facade level caching @superkhau
+  - [ ] Add aggregation caching (kv-memory) to Accounts.getAccountSummary model
+  - [ ] Supertest the facade API (GET /account/summary)
+- DB level Caching - @superkhau
+  - [ ] Add microservice -> DB level caching (kv-memory) to `account-service`
+  - [ ] Add microservice -> DB level caching (kv-memory) to `transaction-service`
+  - [ ] Add microservice -> DB level caching (kv-memory) to `customer-service`
+- Vitals CLI tool (Health dashboard) implementation - @deepak
+  - [ ] Vital CLI tool (CLI that pretty prints the health, simple curl wrapper)
+  - [ ] Exposed Vitals API (GET https://accounts/api/vitals)
+  - [ ] Exposed Vitals API (GET https://transactions/api/vitals)
+  - [ ] Exposed Vitals API (GET https://customers/api/vitals)
+- Swagger connector - @bajtos
+  - [ ] Enable promises (setting on driver which enables promise support, ours is disabled ATM, expose via async/await)
+  - [ ] Support for setting a KV data source as the cache
+  - [ ] Simplify https://github.com/strongloop/loopback-example-facade/blob/master/services/facade/server/models/account.js#L7 to `Customer.find`
+
+# Maybe
+- Failover strategy - @ritch
+  - [ ] 1
+  - [ ] 2
+  - ...
+- [ ] API Gateway caching
+- [ ] Dynamic gridname
+- [ ] Data source configs updates (ie. take gridname in datasources.json)
+- Benchmarks
+ - [ ] ApacheBench
