@@ -4,8 +4,10 @@ This talk focuses on building scalable and resilient microservices with LoopBack
 
 # Must do
 - Endpoints
- - [ ] GET /account/summary/:accountNumber
- - [ ] GET /vitals
+ - [ ] GET http://facade/api/account/summary/:accountNumber
+ - [ ] GET http://facade/api/vitals
+ - [ ] GET http://account/api/vitals
+ - [ ] GET http://customer/api/vitals
 - Publishing v1 kv-extreme-scale - @superkhau
   - [x] Update usage in connector README
   - [x] Update loopback-example-kv-connector
