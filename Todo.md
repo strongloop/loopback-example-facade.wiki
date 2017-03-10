@@ -10,6 +10,7 @@ This talk focuses on building scalable and resilient microservices with LoopBack
 - Example - @ritch
   - [ ] Overview on slides
   - [ ] Copy overview topics to README
+- [ ] Facade level summary request should work - @deepak
 - Facade level caching @superkhau
   - [ ] Add aggregation caching (kv-memory) to Accounts.getAccountSummary model
   - [ ] Supertest the facade API (GET /account/summary)
