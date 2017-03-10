@@ -4,8 +4,8 @@ This talk focuses on building scalable and resilient microservices with LoopBack
 
 # Must do
 - Publishing v1 kv-extreme-scale - @superkhau
-  - [ ] Update usage in connector README
-  - [ ] Update loopback-example-kv-connector
+  - [x] Update usage in connector README
+  - [x] Update loopback-example-kv-connector
   - [ ] Publish v1 connector
 - Example / Docs / Presentation - @ritch
   - [x] Diagram for app arch
@@ -15,8 +15,9 @@ This talk focuses on building scalable and resilient microservices with LoopBack
   - [ ] Caching explained
   - [ ] Health checks explained
   - [ ] Copy README / diagrams to slides
-- [ ] Facade level summary request should work - @deepak
+- [x] Facade level summary request should work - @deepak
 - Facade level caching @superkhau
+  - [ ] Acceptance tests for caching `GET /api/accounts/summary`
   - [ ] Add aggregation caching (kv-memory) to Accounts.getAccountSummary model
   - [ ] Supertest the facade API (GET /account/summary)
 - DB level Caching - @superkhau
