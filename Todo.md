@@ -9,7 +9,7 @@ This talk focuses on building scalable and resilient microservices with LoopBack
  - [ ] GET http://account/api/vitals
  - [ ] GET http://customer/api/vitals
 - Publishing v1 kv-extreme-scale - @superkhau
-  - [x] [Update usage in connector README](https://github.com/strongloop/loopback-connector-kv-extreme-scale/pull/16)
+  - [x] [Update usage in connector README](https://github.com/strongloop/loopback-connector-kv-extreme-scale#usage)
   - [x] Update loopback-example-kv-connector
     - [LB2 example installation fails](https://github.com/strongloop/loopback-example-kv-connectors/issues/8)
     - [LB3 example tests fail](https://github.com/strongloop/loopback-example-kv-connectors/issues/6)
