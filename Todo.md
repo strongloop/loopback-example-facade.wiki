@@ -11,6 +11,8 @@ This talk focuses on building scalable and resilient microservices with LoopBack
 - Publishing v1 kv-extreme-scale - @superkhau
   - [x] Update usage in connector README
   - [x] Update loopback-example-kv-connector
+    - LB2 installation fail https://github.com/strongloop/loopback-example-kv-connectors/issues/8
+    - LB3 failing tests https://github.com/strongloop/loopback-example-kv-connectors/issues/6
   - [ ] Publish v1 connector
 - Acceptance Criteria
  - [ ] Output example for each endpoint (JSON in console.log)
