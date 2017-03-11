@@ -13,7 +13,7 @@ This talk focuses on building scalable and resilient microservices with LoopBack
   - [x] Update loopback-example-kv-connector
     - [LB2 example installation fails](https://github.com/strongloop/loopback-example-kv-connectors/issues/8)
     - [LB3 example tests fail](https://github.com/strongloop/loopback-example-kv-connectors/issues/6)
-  - [ ] Publish v1 connector
+  - [x] [Publish v1 connector](https://www.npmjs.com/package/loopback-connector-kv-extreme-scale)
 - Acceptance Criteria
  - [ ] Output example for each endpoint (JSON in console.log)
  - [ ] Which endpoints to build?
