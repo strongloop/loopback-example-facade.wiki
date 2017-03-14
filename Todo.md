@@ -15,8 +15,8 @@ This talk focuses on building scalable and resilient microservices with LoopBack
     - [LB3 example tests fail](https://github.com/strongloop/loopback-example-kv-connectors/issues/6)
    - [x] [Publish v1 connector](https://www.npmjs.com/package/loopback-connector-kv-extreme-scale)
 - Acceptance Criteria
- - [ ] Output example for each endpoint (JSON in console.log)
- - [ ] Which endpoints to build?
+ - [x] Output example for each endpoint (JSON in console.log)
+ - [x] Which endpoints to build?
 - Example / Docs / Presentation - @ritch
   - [x] Diagram for app arch
   - [x] Diagram for caching topology
@@ -28,7 +28,7 @@ This talk focuses on building scalable and resilient microservices with LoopBack
   - [ ] Copy README / diagrams to slides
 - [x] Facade level summary request should work - @deepak
 - Facade level caching @superkhau
-  - [ ] Acceptance tests for caching `GET /api/accounts/summary`
+  - [x] Acceptance tests for caching `GET /api/accounts/summary`
   - [ ] Add aggregation caching (kv-memory) to Accounts.getAccountSummary model
   - [ ] Supertest the facade API (GET /account/summary)
 - DB level Caching - @superkhau
@@ -40,8 +40,9 @@ This talk focuses on building scalable and resilient microservices with LoopBack
   - [ ] Exposed Vitals API (GET https://accounts/api/vitals)
   - [ ] Exposed Vitals API (GET https://transactions/api/vitals)
   - [ ] Exposed Vitals API (GET https://customers/api/vitals)
+- [ ] Healthcheck Client - @deepak
 - Swagger connector - @bajtos
-  - [ ] Enable promises (setting on driver which enables promise support, ours is disabled ATM, expose via async/await)
+  - [x] Enable promises (setting on driver which enables promise support, ours is disabled ATM, expose via async/await)
   - [ ] Support for setting a KV data source as the cache
   - [ ] Simplify https://github.com/strongloop/loopback-example-facade/blob/master/services/facade/server/models/account.js#L7 to `Customer.find`
 
