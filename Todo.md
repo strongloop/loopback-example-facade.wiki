@@ -2,21 +2,40 @@
 
 This talk focuses on building scalable and resilient microservices with LoopBack. We will go beyond best practices and show you real-world examples that demonstrate caching strategies, health checks, failover and other non-functional requirements for enterprise microservices.
 
+# Acceptance
+
+## 1 - CLI criteria
+
+```
+node health-check-client
+├── facade (healthy)
+| └── accounts (healthy)
+| | ├── accounts-redis (healthy)
+| | ├── accounts-db (healthy)
+| └── transactions (unhealthy)
+| | ├── shared-redis (healthy)
+| | ├── mongodb (unhealthy)
+| └── customers (healthy)
+| | ├── shared-redis (healthy)
+| | ├── internalService (healthy)
+```
+
+## 2 - API criteria
+
+- [ ] GET http://facade/api/account/summary/:accountNumber // get correct json output
+ - [ ] console.log // ---> color checking shared-kv-cache, no, going to microservice
+- [ ] GET http://facade/api/vitals
+- [ ] GET http://account/api/vitals
+- [ ] GET http://customer/api/vitals
+
 # Must do
-- Endpoints
- - [ ] GET http://facade/api/account/summary/:accountNumber
- - [ ] GET http://facade/api/vitals
- - [ ] GET http://account/api/vitals
- - [ ] GET http://customer/api/vitals
+
 - Publish v1 kv-extreme-scale - @superkhau
   - [x] [Update usage in connector README](https://github.com/strongloop/loopback-connector-kv-extreme-scale#usage)
   - [x] Update loopback-example-kv-connector
     - [LB2 example installation fails](https://github.com/strongloop/loopback-example-kv-connectors/issues/8)
     - [LB3 example tests fail](https://github.com/strongloop/loopback-example-kv-connectors/issues/6)
    - [x] [Publish v1 connector](https://www.npmjs.com/package/loopback-connector-kv-extreme-scale)
-- Acceptance Criteria
- - [x] Output example for each endpoint (JSON in console.log)
- - [x] Which endpoints to build?
 - Example / Docs / Presentation - @ritch
   - [x] Diagram for app arch
   - [x] Diagram for caching topology
