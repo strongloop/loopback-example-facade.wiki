@@ -47,9 +47,8 @@ node health-check-client
   - [ ] Copy README / diagrams to slides
 - [x] Facade level summary request should work - @deepak
 - Facade level caching @superkhau
-  - [x] Acceptance tests for caching `GET /api/accounts/summary`
-  - [ ] Add aggregation caching (kv-memory) to Accounts.getAccountSummary model
-  - [ ] Supertest the facade API (GET /account/summary)
+  - [x] Tests for caching `GET /api/accounts/summary`
+  - [x] Add aggregation caching (kv-memory) to Accounts.getAccountSummary model
 - DB level Caching - @superkhau
   - [ ] Add microservice -> DB level caching (kv-memory) to `account-service`
   - [ ] Add microservice -> DB level caching (kv-memory) to `transaction-service`
