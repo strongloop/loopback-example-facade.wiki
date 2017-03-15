@@ -8,7 +8,7 @@ This talk focuses on building scalable and resilient microservices with LoopBack
 - [ ] @deepak Refactor vitals to shared component/middleware
 - [ ] @deepak Refactor vitals endpoint to ping real data sources instead of hardcoding return values
 - [ ] @superkhau Integrating @bajtos's swagger caching in facade
-- [ ] @ritch Add health check to slides
+- [ ] @ritch Add health check outline to presentation slides
 
 # Acceptance
 
