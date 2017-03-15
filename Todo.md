@@ -2,6 +2,13 @@
 
 This talk focuses on building scalable and resilient microservices with LoopBack. We will go beyond best practices and show you real-world examples that demonstrate caching strategies, health checks, failover and other non-functional requirements for enterprise microservices.
 
+##170315
+
+- [ ] @deepak Add latency to health check
+- [ ] @deepak Refactor vitals to shared component/middleware
+- [ ] @deepak Refactor vitals endpoint to ping real data sources instead of hardcoding return values
+- [ ] @superkhau Integrating @bajtos's swagger caching in facade
+
 # Acceptance
 
 ## 1 - CLI criteria
@@ -24,9 +31,9 @@ node health-check-client
 
 - [x] GET http://facade/api/account/summary/:accountNumber // get correct json output
   - [ ] console.log // ---> color checking shared-kv-cache, no, going to microservice
-- [ ] GET http://facade/api/vitals
-- [ ] GET http://account/api/vitals
-- [ ] GET http://customer/api/vitals
+- [x] GET http://facade/api/vitals
+- [x] GET http://account/api/vitals
+- [x] GET http://customer/api/vitals
 
 # Must do
 
