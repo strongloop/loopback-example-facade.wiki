@@ -4,10 +4,11 @@ This talk focuses on building scalable and resilient microservices with LoopBack
 
 ## 170315
 
-- [ ] @deepak Add latency to health check
+- [ ] @deepak Add latency to health check client
 - [ ] @deepak Refactor vitals to shared component/middleware
 - [ ] @deepak Refactor vitals endpoint to ping real data sources instead of hardcoding return values
 - [ ] @superkhau Integrating @bajtos's swagger caching in facade
+- [ ] @ritch Add health check to slides
 
 # Acceptance
 
