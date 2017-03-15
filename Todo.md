@@ -24,9 +24,9 @@ node health-check-client
 
 - [x] GET http://facade/api/account/summary/:accountNumber // get correct json output
  - [ ] console.log // ---> color checking shared-kv-cache, no, going to microservice
-- [ ] GET http://facade/api/vitals
-- [ ] GET http://account/api/vitals
-- [ ] GET http://customer/api/vitals
+- [x] GET http://facade/api/vitals
+- [x] GET http://account/api/vitals
+- [x] GET http://customer/api/vitals
 
 # Must do
 
