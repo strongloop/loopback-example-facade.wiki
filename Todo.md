@@ -2,7 +2,7 @@
 
 This talk focuses on building scalable and resilient microservices with LoopBack. We will go beyond best practices and show you real-world examples that demonstrate caching strategies, health checks, failover and other non-functional requirements for enterprise microservices.
 
-##170315
+## 170315
 
 - [ ] @deepak Add latency to health check
 - [ ] @deepak Refactor vitals to shared component/middleware
