@@ -62,7 +62,7 @@ node health-check-client
 - Swagger connector - @bajtos
   - [x] Enable promises (setting on driver which enables promise support, ours is disabled ATM, expose via async/await)
   - [ ] Support for setting a KV data source as the cache
-  - [ ] Simplify https://github.com/strongloop/loopback-example-facade/blob/master/services/facade/server/models/account.js#L7 to `Customer.find`
+  - [ ] Simplify lib/services to `Customer.find` (see https://github.com/strongloop/loopback-example-facade/blob/e5c3b7057de81b05c41a60f493d79916ba20e26b/services/facade/lib/services.js#L37)
 
 # Acceptance Criteria
 
