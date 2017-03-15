@@ -22,7 +22,7 @@ node health-check-client
 
 ## 2 - API criteria
 
-- [ ] GET http://facade/api/account/summary/:accountNumber // get correct json output
+- [x] GET http://facade/api/account/summary/:accountNumber // get correct json output
  - [ ] console.log // ---> color checking shared-kv-cache, no, going to microservice
 - [ ] GET http://facade/api/vitals
 - [ ] GET http://account/api/vitals
@@ -55,11 +55,11 @@ node health-check-client
   - [ ] Add microservice -> DB level caching (kv-memory) to `transaction-service`
   - [ ] Add microservice -> DB level caching (kv-memory) to `customer-service`
 - Vitals CLI tool (Health dashboard) implementation - @deepak
-  - [ ] Vital CLI tool (CLI that pretty prints the health, simple curl wrapper)
-  - [ ] Exposed Vitals API (GET https://accounts/api/vitals)
-  - [ ] Exposed Vitals API (GET https://transactions/api/vitals)
-  - [ ] Exposed Vitals API (GET https://customers/api/vitals)
-- [ ] Healthcheck Client - @deepak
+  - [x] Vital CLI tool (CLI that pretty prints the health, simple curl wrapper)
+  - [x] Exposed Vitals API (GET https://accounts/api/vitals)
+  - [x] Exposed Vitals API (GET https://transactions/api/vitals)
+  - [x] Exposed Vitals API (GET https://customers/api/vitals)
+- [x] Healthcheck Client - @deepak
 - Swagger connector - @bajtos
   - [x] Enable promises (setting on driver which enables promise support, ours is disabled ATM, expose via async/await)
   - [ ] Support for setting a KV data source as the cache
