@@ -68,9 +68,9 @@ node health-check-client
   - [ ] Exposed Vitals API (GET https://customers/api/vitals)
 - [ ] Healthcheck Client - @deepak
 - Swagger connector - @bajtos
-  - [x] Enable promises (setting on driver which enables promise support, ours is disabled ATM, expose via async/await)
-  - [ ] Support for setting a KV data source as the cache
-  - [ ] Simplify lib/services to `Customer.find` (see https://github.com/strongloop/loopback-example-facade/blob/e5c3b7057de81b05c41a60f493d79916ba20e26b/services/facade/lib/services.js#L37)
+  - [x] Enable promises (setting on driver which enables promise support, ours is disabled ATM, expose via async/await) - https://github.com/strongloop/loopback-connector-swagger/pull/25
+  - [x] Support for setting a KV data source as the cache - https://github.com/strongloop/loopback-connector-swagger/pull/27
+  - [x] Simplify lib/services to `Customer.find` - https://github.com/strongloop/loopback-example-facade/commit/96a8abd22e084d9afe88e65a2891a5a2860f23cd by @superkhau
 
 # Acceptance Criteria
 
