@@ -7,7 +7,7 @@ This talk focuses on building scalable and resilient microservices with LoopBack
 - [ ] @deepak Add latency to health check client
 - [ ] @deepak Refactor vitals to shared component/middleware
 - [ ] @deepak Refactor vitals endpoint to ping real data sources instead of hardcoding return values
-- [ ] @superkhau Integrating @bajtos's swagger caching in facade
+- [x] @superkhau Integrating @bajtos's swagger caching in facade - done by @bajtos in https://github.com/strongloop/loopback-example-facade/pull/35
 - [ ] @ritch Add health check outline to presentation slides
 
 # Acceptance
