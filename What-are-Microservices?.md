@@ -1,6 +1,3 @@
-
-## What are Microservices?
-
 > "a suite of small services, each running in its own process and communicating with lightweight mechanisms, often an HTTP resource API"
 > - [Martin Fowler (on Microservices)](https://martinfowler.com/articles/microservices.html)
 
