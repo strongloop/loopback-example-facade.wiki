@@ -6,7 +6,7 @@
 
  - Client specific APIs reduce the number of requests. 
  - Clients do not have to know about Microservices, just the API from the Facade
- - Clients can be simpler by using coarse grain APIs provided by the facade.
+ - Clients can be simpler by using coarse grain APIs provided by the Facade.
  - Allows for protocol mediation between the Client and Microservices.
  - API design can be driven from the Client / consumer end; leading to improved user experience.
  - Single point of entry for clients to interact with.
