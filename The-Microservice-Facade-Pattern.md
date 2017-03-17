@@ -16,7 +16,7 @@ The facade provides easy standard business models as APIs for the users like, PO
 Microservices implements business logic and provides internal services or internal APIs, like debit an account, create Ach Transaction, validate cheque fraudevents, etc. Microservices need to use the best tools available across different plaforms and runtimes to give a consistent service abstraction. Microservices are hence PolyGlot services and could use multiple languages and runtimes within the same application domain. In Microservices Architecture, fine grained services allow APIs to securely access many resources and tools with agility.
 
 
-## What is it?
+## What is the Microservice Facade Pattern?
 
 ![](https://github.com/strongloop/loopback-example-facade/blob/master/doc/hi-resolution/Facade%20Pattern.png)
 
