@@ -14,6 +14,6 @@ Readiness checks are performed similarly to aliveness checks, but the value retu
 
 System status checks differ from aliveness and readiness checks as they should report information about the interdependencies of the system as a whole (Microservics, databases, caches, etc).
 
-The Facade Microservice pattern enables this by cascading system check requests down to all Microservices. Providing the system status as a public endpoint allows external consumers to view the status of the application as a whole (eg. [Github System Status](https://status.github.com/)
+The Facade Microservice pattern enables this by cascading system check requests down to all Microservices. Providing the system status as a public endpoint allows external consumers to view the status of the application as a whole (eg. [Github System Status](https://status.github.com/))
 
 ![Health](https://github.com/strongloop/loopback-example-facade/blob/master/doc/hi-resolution/health-simple.png)
