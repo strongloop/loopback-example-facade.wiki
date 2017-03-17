@@ -1,5 +1,5 @@
  - [[What are Microservices?]]
- - [[The Microservices Facade Pattern]]
+ - [[The Microservice Facade Pattern]]
  - [[Caching Strategies]]
  - [[Health Checks and System Status]]
  - [[Transforming your Architecture]]
