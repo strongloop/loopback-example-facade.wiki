@@ -1,3 +1,7 @@
+## The Old Way
+
+![](https://github.com/strongloop/loopback-example-facade/blob/master/doc/hi-resolution/soa-arch.png)
+
 ## Goals
 * **User innovation** : user applications in mobile/web must have easier access to banking services and automation through external APIs. eg: When booking flights through an airline's app, the user may have a credit card which gets them points from the banking institution as well as the payment service provider (eg: VISA, mastercard). If the airlines is able to claim the points of the purchase onbehalf of the consumer automatically through an external API, the consumer can use it to buy a lunch en-route free of charge. 
 
