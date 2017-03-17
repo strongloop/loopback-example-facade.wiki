@@ -1,5 +1,11 @@
 ## The Old Way
 
+- what enterprise do now
+- new objectives coming in 2017
+- current way does not work for reasons (old infra cost a lot +complex, new stuff less complex and cheaper -- more with less)
+- this thing called microservices
+- [[the microservice facade pattern]]
+
 ![](https://github.com/strongloop/loopback-example-facade/blob/master/doc/hi-resolution/soa-arch.png)
 
 ## Goals
