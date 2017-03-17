@@ -1,6 +1,6 @@
 This example demonstrates two styles of Microservice caching. **Public** - sharing a cache between multiple services and **Private** - isolated caching, one cache per service.
 
-![Caching](https://github.com/strongloop/loopback-example-facade/blob/master/doc/hi-resolution/request-caching.png)
+![Caching](https://github.com/strongloop/loopback-example-facade/blob/master/doc/hi-resolution/Topology.png)
 
 **Public Cache Example**
 
