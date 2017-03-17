@@ -1,6 +1,6 @@
  - [[What are Microservices?]]
  - [[The Microservice Facade Pattern]]
+ - [[Transforming your Architecture]]
  - [[RESTful Composition]]
  - [[Caching Strategies]]
  - [[Health Checks and System Status]]
- - [[Transforming your Architecture]]
