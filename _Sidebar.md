@@ -1,4 +1,4 @@
- - [[Transforming your Architecture]]
+ - [[The Interaction Tier]]
  - [[The Microservice Facade Pattern]]
  - [[RESTful Composition]]
  - [[Caching Strategies]]
