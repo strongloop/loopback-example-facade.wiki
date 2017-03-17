@@ -28,9 +28,3 @@ Microservices implements business logic and provides internal services or intern
  - Allows for protocol mediation between the Client and Microservices.
  - API design can be driven from the Client / consumer end; leading to improved user experience.
  - Single point of entry for clients to interact with.
-
-## An Example
-
-In the diagram below, you can see the an example (`GET /account/summary`) that implements the Microservice Facade pattern.
-
-![](https://github.com/strongloop/loopback-example-facade/blob/master/doc/hi-resolution/Account%20Summary.png)
