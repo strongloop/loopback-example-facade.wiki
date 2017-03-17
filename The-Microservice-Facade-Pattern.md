@@ -1,8 +1,8 @@
-**What is it?**
+## What is it?
 
 ![](https://github.com/strongloop/loopback-example-facade/blob/master/doc/hi-resolution/Facade%20Pattern.png)
 
-**Why use it?**
+## Why use it?
 
  - Client specific APIs reduce the number of requests. 
  - Clients do not have to know about Microservices, just the API from the Facade
