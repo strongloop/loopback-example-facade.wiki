@@ -1,4 +1,3 @@
- - [[What are Microservices?]]
  - [[Transforming your Architecture]]
  - [[The Microservice Facade Pattern]]
  - [[RESTful Composition]]
