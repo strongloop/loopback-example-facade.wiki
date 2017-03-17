@@ -25,4 +25,4 @@ HEALTHCHECK --interval=1m --timeout=10s \
 }
 ```
 
-![Health](https://github.com/strongloop/loopback-example-facade/blob/master/doc/health.png)
+![Health](https://github.com/strongloop/loopback-example-facade/blob/master/doc/hi-resolution/health-simple.png)
