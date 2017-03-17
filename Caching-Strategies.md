@@ -2,12 +2,6 @@ This example demonstrates two styles of Microservice caching. **Public** - shari
 
 ![Caching](https://github.com/strongloop/loopback-example-facade/blob/master/doc/request-caching.png)
 
-**How to choose which style of cache to use?**
-
-In the diagram above you can see where each type of caching is appropriate. As requests flow from top to bottom, caching should become less aggressive. At the lower layers, data consistency is more important than performance. At the higher levels, eg. the facade and API gateway, caching can be much more aggressive. As mentioned above, the facade layer should not have any business logic. This means data at this layer does not have the same consistency requirements as data in the lower tiers.
-
-Microservices should be isolated. When possible this should be applied to their dependencies, in this case their cache. Isolation allows you to develop services independently and quickly. Rebuilding services becomes much simpler this way, since there aren't shared contracts for a shared cache.
-
 **Public Cache Example**
 
 
@@ -54,10 +48,11 @@ module.exports = function(Model, options) {
 
 The private cache example, demonstrates a simple caching layer for an individual microservice. The details of `getKeyForFilter`, how the cached data is stored (eg. JSON) and all other concerns need to be understood only by this service.
 
-**TTL**
+## How to choose which style of cache to use?
 
-  - ttl
-   - data that doesn't change often should be cached with a ttl that reflects a longer time / usage
-   - data that changes often should be cached with a shorter ttl
-  - consistency (only in SoR) vs highly dynamic (only in cache)
-    - what makes it hard is the grey area in between 
+In the diagram above you can see where each type of caching is appropriate. As requests flow from top to bottom, caching should become less aggressive. At the lower layers, data consistency is more important than performance. At the higher levels, eg. the facade and API gateway, caching can be much more aggressive. As mentioned above, the facade layer should not have any business logic. This means data at this layer does not have the same consistency requirements as data in the lower tiers.
+
+Microservices should be isolated. When possible this should be applied to their dependencies, in this case their cache. Isolation allows you to develop services independently and quickly. Rebuilding services becomes much simpler this way, since there aren't shared contracts for a shared cache.
+
+## Cache Invalidation
+
